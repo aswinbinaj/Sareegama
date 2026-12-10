@@ -1,0 +1,123 @@
+import Image from "next/image";
+import Link from "next/link";
+
+export function Footer() {
+  return (
+    <footer className="w-full bg-[var(--color-background)] border-t border-[var(--color-border)]/65">
+      <div className="max-w-[1320px] mx-auto px-5 md:px-8 py-12 sm:py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
+        <div>
+          <div className="flex items-center gap-3">
+            <Image
+              src="/images/brand/logo.webp"
+              alt="Sareegamaa emblem"
+              width={44}
+              height={44}
+              loading="lazy"
+              className="w-[42px] h-[42px] rounded-full object-cover border border-[var(--color-border)]/60"
+            />
+            <div>
+              <p className="font-serif text-[21px] text-[var(--color-primary)] leading-none">
+                Sareegamaa
+              </p>
+              <p className="mt-1 font-sans text-[9.5px] uppercase tracking-[0.22em] text-[var(--color-text-muted)]">
+                Sounds of Sarees
+              </p>
+            </div>
+          </div>
+          <p className="mt-4 font-serif text-[15px] leading-[1.6] text-[var(--color-text-muted)] max-w-[260px]">
+            Curated handloom silk and Gadwal sico sarees celebrating rhythm,
+            colour, and enduring Indian craft.
+          </p>
+        </div>
+
+        <div>
+          <p className="font-sans text-[10.5px] uppercase tracking-[0.2em] text-[var(--color-accent)]">
+            Explore
+          </p>
+          <ul className="mt-3.5 space-y-2.5 font-serif text-[16px] text-[var(--color-text)]">
+            <li>
+              <Link
+                href="/collection"
+                prefetch={false}
+                className="hover:text-[var(--color-primary)] transition-colors"
+              >
+                The Signature Edit
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/about"
+                prefetch={false}
+                className="hover:text-[var(--color-primary)] transition-colors"
+              >
+                Our Story &amp; Clusters
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/contact"
+                prefetch={false}
+                className="hover:text-[var(--color-primary)] transition-colors"
+              >
+                Contact &amp; Styling
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/cart"
+                prefetch={false}
+                className="hover:text-[var(--color-primary)] transition-colors"
+              >
+                Shopping Bag
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p className="font-sans text-[10.5px] uppercase tracking-[0.2em] text-[var(--color-accent)]">
+            Atelier Policies
+          </p>
+          <ul className="mt-3.5 space-y-2.5 font-serif text-[15.5px] text-[var(--color-text-muted)]">
+            <li>Pure handloom provenance</li>
+            <li>Complimentary muslin saree wrap</li>
+            <li>Unboxing video required for claims</li>
+            <li>No returns, exchanges or COD</li>
+          </ul>
+        </div>
+
+        <div>
+          <p className="font-sans text-[10.5px] uppercase tracking-[0.2em] text-[var(--color-accent)]">
+            Concierge
+          </p>
+          <ul className="mt-3.5 space-y-2.5 font-serif text-[15.5px] text-[var(--color-text)]">
+            <li>WhatsApp: +91 99959 96455</li>
+            <li>concierge@sareegamaa.in</li>
+            <li>
+              <a
+                href="https://www.instagram.com/saree.gamaa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[var(--color-primary)] hover:underline underline-offset-4"
+              >
+                Instagram @saree.gamaa
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="border-t border-[var(--color-border)]/45 py-5 px-4">
+        <p className="max-w-[1320px] mx-auto text-center font-sans text-[10.5px] tracking-[0.06em] text-[var(--color-text-muted)]">
+          <Link
+            href="/"
+            className="text-[var(--color-primary)] hover:underline underline-offset-2"
+          >
+            www.sareegamaa.in
+          </Link>{" "}
+          · Sareegamaa — Sounds of Sarees · Editorial boutique preview
+        </p>
+      </div>
+    </footer>
+  );
+}

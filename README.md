@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sareegamaa — Sounds of Sarees
+
+Modern luxury Indian saree boutique storefront built with **Next.js 16 (App Router)**, **TypeScript**, and **Tailwind CSS v4**.
+
+## Features
+
+- **Editorial Home (`/`)** — Split hero showcase, craft highlights strip, curated signature edit grid with instant category & favourites filtering, and asymmetric heritage story section.
+- **Collection Catalogue (`/collection`)** — Category tabs (`All`, `Zari accents`, `Contrast colours`, `Favourites`), live keyword search, price sorting, and quick-add controls.
+- **Product Details (`/products/[id]`)** — High-resolution `3:4` saree photography, weave provenance & fabric specification tiles, blouse stitching preference selector, persistent favourites, and direct WhatsApp inquiry link.
+- **About & Contact (`/about`, `/contact`)** — Heritage story, weave philosophy, concierge contact details, and validated inquiry form.
+- **Slide-Over Bag Drawer, Cart & Checkout Preview (`/cart`, `/checkout`)** — Client-side `localStorage` persistence for both shopping bag and saved favourites, quantity controls, and simulated order confirmation.
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router, Turbopack)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4 + CSS Custom Properties (`app/globals.css`)
+- **Typography:** `Cormorant Garamond` & `Inter` via `next/font/google`
+- **Icons:** `lucide-react`
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev     # Start development server
+npm run lint    # Run ESLint
+npm run build   # Typecheck & create production build
+npm run start   # Serve production build
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+├── app/
+│   ├── about/page.tsx
+│   ├── cart/page.tsx
+│   ├── checkout/page.tsx
+│   ├── collection/page.tsx
+│   ├── contact/page.tsx
+│   ├── products/[id]/page.tsx
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── robots.ts
+│   └── sitemap.ts
+├── components/
+│   ├── cart/
+│   ├── layout/
+│   ├── products/
+│   ├── providers/
+│   └── sections/
+├── data/products.ts
+├── hooks/
+├── lib/format.ts
+├── public/images/
+└── types/product.ts
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploying to Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push this repository to GitHub.
+2. Import the repository in the [Vercel Dashboard](https://vercel.com/new) with the default Next.js settings (`npm run build`).
+3. When ready for public search indexing, remove `robots: { index: false, follow: false }` from `app/layout.tsx` and update `app/robots.ts` to allow crawling.
