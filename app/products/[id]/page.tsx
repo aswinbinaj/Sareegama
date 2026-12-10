@@ -74,9 +74,9 @@ export default async function ProductDetailPage({
       <div className="max-w-[1320px] mx-auto px-[15px] md:px-8 pt-6 pb-16 sm:pt-10 sm:pb-24">
         <nav
           aria-label="Breadcrumb"
-          className="font-sans text-[10.5px] uppercase tracking-[0.16em] text-[var(--color-text-muted)]"
+          className="font-sans text-[11px] uppercase tracking-[0.12em] text-[var(--color-text-muted)]"
         >
-          <ol className="flex flex-wrap items-center gap-2">
+          <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 leading-relaxed">
             <li>
               <Link href="/" className="hover:text-[var(--color-primary)]">
                 Home
@@ -88,7 +88,7 @@ export default async function ProductDetailPage({
                 href="/collection"
                 className="hover:text-[var(--color-primary)]"
               >
-                The Signature Edit
+                Collection
               </Link>
             </li>
             <li aria-hidden="true">/</li>
@@ -109,7 +109,7 @@ export default async function ProductDetailPage({
                 className="object-cover object-center"
               />
             </div>
-            <p className="mt-2.5 font-sans text-[10.5px] tracking-[0.04em] text-[var(--color-text-muted)]">
+            <p className="mt-2.5 font-sans text-[11.5px] tracking-[0.02em] text-[var(--color-text-muted)]">
               {product.modelNote}
             </p>
           </div>
@@ -145,10 +145,10 @@ export default async function ProductDetailPage({
                   key={tile.label}
                   className="rounded-sm border border-[var(--color-border)]/65 bg-[var(--color-white)]/45 p-3.5"
                 >
-                  <p className="font-sans text-[9.5px] uppercase tracking-[0.18em] text-[var(--color-accent)]">
+                  <p className="font-sans text-[10.5px] uppercase tracking-[0.16em] text-[var(--color-accent)]">
                     {tile.label}
                   </p>
-                  <p className="mt-1 font-serif text-[15px] leading-[1.4] text-[var(--color-text)]">
+                  <p className="mt-1 font-serif text-[15.5px] leading-[1.4] text-[var(--color-text)]">
                     {tile.value}
                   </p>
                 </div>
