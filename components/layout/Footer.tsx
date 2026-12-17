@@ -107,16 +107,21 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-[var(--color-border)]/45 py-5 px-4">
-        <p className="max-w-[1320px] mx-auto text-center font-sans text-[11.5px] leading-relaxed tracking-[0.04em] text-[var(--color-text-muted)]">
-          <Link
-            href="/"
-            className="text-[var(--color-primary)] hover:underline underline-offset-2"
+      <div className="border-t border-[var(--color-border)]/45 py-5 px-5 md:px-8">
+        <div className="max-w-[1320px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center font-sans text-[11.5px] leading-relaxed tracking-[0.04em] text-[var(--color-text-muted)]">
+          <p>&copy; 2026 Sareegamaa — Sounds of Sarees. All rights reserved.</p>
+          <a
+            href="https://storebase.in/landing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[var(--color-primary)] transition-colors"
           >
-            www.sareegamaa.in
-          </Link>{" "}
-          · Sareegamaa — Sounds of Sarees · Editorial boutique preview
-        </p>
+            Powered by{" "}
+            <span className="font-medium text-[var(--color-text)]">
+              StoreBase.IN
+            </span>
+          </a>
+        </div>
       </div>
     </footer>
   );
