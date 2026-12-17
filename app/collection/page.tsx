@@ -21,8 +21,9 @@ export default function CollectionPage() {
             The Signature <span className="italic">Edit</span>
           </h1>
           <p className="mt-3.5 font-serif text-[16px] sm:text-[18px] leading-[1.6] text-[var(--color-text)]">
-            Handloom silk-cotton, Gadwal sico, and metallic zari weaves curated
-            for movement, poise, and lasting colour.
+            Explore Mangalgiri patt, Maheshwari silk-cotton, Gadwal sico, Silk
+            Mark certified soft silk, puremix Kanchipuram, 120 count mul
+            cotton, and pure handloom Chanderi weaves.
           </p>
         </div>
       </section>

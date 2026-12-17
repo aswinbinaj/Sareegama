@@ -1,10 +1,14 @@
-export type FilterCategory =
-  | "all"
-  | "zari-accents"
-  | "contrast-colours"
-  | "favourites";
+export type ProductCategoryTag =
+  | "mangalgiri-patt"
+  | "maheswari-silkcotton"
+  | "gadwal-sico"
+  | "pure-soft-silk"
+  | "puremix-kanchipuram"
+  | "budget-mangalgiris"
+  | "mul-cotton-120"
+  | "chanderi-silk";
 
-export type ProductCategoryTag = "zari-accents" | "contrast-colours";
+export type FilterCategory = "all" | ProductCategoryTag | "favourites";
 
 export interface SareeProduct {
   id: string;

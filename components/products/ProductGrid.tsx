@@ -39,6 +39,7 @@ export function ProductGrid({ showToolbar = false }: ProductGridProps) {
         (product) =>
           product.title.toLowerCase().includes(q) ||
           product.subtitle.toLowerCase().includes(q) ||
+          product.collectionCategory.toLowerCase().includes(q) ||
           product.fabric.toLowerCase().includes(q) ||
           product.weaveOrigin.toLowerCase().includes(q)
       );
@@ -85,7 +86,7 @@ export function ProductGrid({ showToolbar = false }: ProductGridProps) {
               type="search"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search colour, weave, Gadwal..."
+              placeholder="Search Mangalgiri, Gadwal, Chanderi..."
               aria-label="Search sarees"
               className="w-full rounded-full border border-[var(--color-border)] bg-[var(--color-white)]/60 pl-9 pr-4 py-2 font-sans text-[11.5px] text-[var(--color-text)] placeholder:text-[var(--color-text-muted)]/75 focus:border-[var(--color-primary)] focus:outline-none"
             />

@@ -4,12 +4,12 @@ const CRAFT_HIGHLIGHTS = [
   {
     icon: Sparkles,
     title: "Pure Handloom",
-    subtitle: "Silk cotton & sico",
+    subtitle: "Mangalgiri, Gadwal & Chanderi",
   },
   {
     icon: Layers,
-    title: "Authentic Zari",
-    subtitle: "Korvai & temple weaves",
+    title: "Silk Mark & Zari",
+    subtitle: "Pure soft silk & puremix",
   },
   {
     icon: ShieldCheck,
